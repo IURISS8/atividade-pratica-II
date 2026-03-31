@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+#cabecalho {
+    background-color: #003366;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+#cabecalho h1 {
+    color: white;
+    margin: 0;
+}
+
+.menu {
+    text-align: center;
+    padding: 15px;
+    background-color: #e8e8e8;
+    border-bottom: 2px solid #003366;
+}
+
+.menu a {
+    color: #003366;
+    margin-right: 20px;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.conteudo {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #cccccc;
+}
+
+.conteudo h2 {
+    color: #003366;
+    margin-top: 0;
+}
+
+.conteudo p {
+    color: #444444;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #aaaaaa;
+    font-size: 15px;
+}
+
+.formulario textarea {
+    height: 130px;
+}
+
+.formulario button {
+    background-color: #003366;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.rodape {
+    text-align: center;
+    padding: 20px;
+    background-color: #003366;
+    margin-top: 30px;
+}
+
+.rodape p {
+    color: white;
+    font-size: 14px;
+    margin: 0;
+}
